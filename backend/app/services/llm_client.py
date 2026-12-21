@@ -125,7 +125,7 @@ async def chat_completion(
             if json_mode:
                 payload["format"] = "json"
             resp = await client.post(f"{root}/api/chat", json=payload)
-            # Older Ollama versions may reject the `think` parameter with 400 — retry without it
+            # Older Ollama versions may reject the `think` parameter with 400 - retry without it
             if resp.status_code == 400 and "think" in resp.text.lower():
                 payload.pop("think", None)
                 resp = await client.post(f"{root}/api/chat", json=payload)
@@ -648,7 +648,7 @@ async def parse_gdd_with_llm_or_fallback(
     try:
         focused = _focus_gdd_for_llm(text, max_chars=24000)
         cd_block = (
-            f"\n\nUSER CREATIVE DIRECTION / THEME GUARDRAILS (highest priority — weave strongly into Style Bible and every asset prompt):\n{creative_direction.strip()}\n"
+            f"\n\nUSER CREATIVE DIRECTION / THEME GUARDRAILS (highest priority - weave strongly into Style Bible and every asset prompt):\n{creative_direction.strip()}\n"
             if creative_direction and creative_direction.strip()
             else ""
         )

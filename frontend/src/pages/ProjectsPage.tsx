@@ -254,7 +254,7 @@ export function ProjectsPage({
       {llmUnconfigured && (
         <div className="banner banner-info">
           <span>
-            <strong>Offline Heuristic GDD Parser Active.</strong> No LLM provider is configured —
+            <strong>Offline Heuristic GDD Parser Active.</strong> No LLM provider is configured -
             ToneAnvil will parse structured Game Design Documents locally, or you can connect Ollama, LM
             Studio, Gemini, OpenAI, or Anthropic in Settings.
           </span>
@@ -602,7 +602,7 @@ export function ProjectsPage({
                       <strong style={{ color: 'var(--navy)' }}>{p.name}</strong>
                       <div className="small muted mono">{p.slug}</div>
                     </td>
-                    <td>{p.theme || <span className="muted">—</span>}</td>
+                    <td>{p.theme || <span className="muted">-</span>}</td>
                     <td className="center mono">
                       <span
                         className={`badge ${

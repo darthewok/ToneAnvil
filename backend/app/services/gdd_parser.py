@@ -398,11 +398,11 @@ def _extract_bold_blocks(section_text: str) -> list[tuple[str, str]]:
 
 
 def _extract_numbered_or_bulleted_sfx(sfx_sec: str) -> list[dict[str, str]]:
-    """Extract SFX items from numbered/bulleted markdown lists like '1. **UI Confirm** — ...'."""
+    """Extract SFX items from numbered/bulleted markdown lists like '1. **UI Confirm** - ...'."""
     items: list[dict[str, str]] = []
     for line in sfx_sec.splitlines():
         s = line.strip()
-        # Match "1. **Name** — desc" or "- **Name**: desc"
+        # Match "1. **Name** - desc" or "- **Name**: desc"
         m = re.match(
             r"^(?:\d+\.|[-*])\s*\*\*([^*]+?)\*\*\s*(?:[—–\-:]|\s)\s*(.+)$",
             s,
@@ -1225,7 +1225,7 @@ def parse_gdd_heuristic(
                         implementation_notes=notes,
                     )
 
-    # 9. Sparse GDD fallback — propose a complete universal indie game audio suite
+    # 9. Sparse GDD fallback - propose a complete universal indie game audio suite
     has_explicit_manifest = bool(assets)
     if not assets:
         warnings.append(

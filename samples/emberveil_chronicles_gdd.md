@@ -1,4 +1,4 @@
-# Emberveil Chronicles — Game Design Document
+# Emberveil Chronicles - Game Design Document
 
 **Game Title:** Emberveil Chronicles  
 **Genre:** Indie Fantasy Action-Adventure RPG  
@@ -87,6 +87,6 @@ Cohesive chamber-folk and cinematic indie orchestral soundtrack built around aco
 | `SFX_Sword_Parry` | Timed shield/blade parry | 0.55 s | Resonant metallic clang with bright ringing overtone | Trigger 40ms hitstop |
 | `SFX_Spell_Lantern_Cast` | Player casts Emberveil lantern spell | 0.9 s | Warm whoosh of ember fire and crystalline chime bloom | Stereo burst |
 | `SFX_Enemy_Hit_Stone` | Attack lands on stone guardian | 0.5 s | Heavy granite thud with crumbling pebble debris | Spatial 3D attenuation |
-| `SFX_Item_Pickup` | Player collects relic or ember shard | 0.75 s | Sparkling harmonic bell chime with gentle magic sparkle | — |
+| `SFX_Item_Pickup` | Player collects relic or ember shard | 0.75 s | Sparkling harmonic bell chime with gentle magic sparkle | - |
 | `SFX_Chest_Open` | Treasure chest unlocked and opened | 1.4 s | Heavy wooden creak, brass latch click, warm golden shimmer | Duck exploration loop -3 dB |
 | `SFX_Shrine_Activate` | Ancient sun-shrine ignited | 2.2 s | Deep resonant stone hum rising into radiant harmonic chord | Plays before Quest Complete fanfare |

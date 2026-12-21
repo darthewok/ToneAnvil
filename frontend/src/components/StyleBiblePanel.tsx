@@ -504,7 +504,7 @@ export function StyleBiblePanel({ project, onProjectUpdated }: StyleBiblePanelPr
           {/* Loudness & Implementation Notes */}
           <div className="grid-2">
             <div className="field">
-              <label htmlFor="sb-lufs-mob">Target Loudness — Mobile / Handheld (LUFS)</label>
+              <label htmlFor="sb-lufs-mob">Target Loudness - Mobile / Handheld (LUFS)</label>
               <input
                 id="sb-lufs-mob"
                 type="number"
@@ -515,7 +515,7 @@ export function StyleBiblePanel({ project, onProjectUpdated }: StyleBiblePanelPr
               />
             </div>
             <div className="field">
-              <label htmlFor="sb-lufs-desk">Target Loudness — Desktop / Console (LUFS)</label>
+              <label htmlFor="sb-lufs-desk">Target Loudness - Desktop / Console (LUFS)</label>
               <input
                 id="sb-lufs-desk"
                 type="number"

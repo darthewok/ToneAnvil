@@ -1,7 +1,7 @@
 [project]
 name = "toneanvil-backend"
 version = "1.0.0"
-description = "ToneAnvil — Indie Game Audio Workbench Backend"
+description = "ToneAnvil - Indie Game Audio Workbench Backend"
 requires-python = ">=3.11"
 dependencies = [
     "fastapi>=0.115.0",

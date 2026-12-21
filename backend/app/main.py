@@ -35,7 +35,7 @@ async def lifespan(_app: FastAPI):
 app = FastAPI(
     title="ToneAnvil",
     version=APP_VERSION,
-    description="Indie Game Audio Studio — ACE Music V1 Flash + TangoFlux + FFmpeg DSP",
+    description="Indie Game Audio Studio - ACE Music V1 Flash + TangoFlux + FFmpeg DSP",
     lifespan=lifespan,
 )
 

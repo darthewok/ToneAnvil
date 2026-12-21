@@ -233,7 +233,7 @@ export function FoundationPicker({
           <div>
             <div className="row-gap">
               <h2 style={{ border: 'none', margin: 0, padding: 0 }}>
-                Main Theme Foundation — {name || foundationAsset.name}
+                Main Theme Foundation - {name || foundationAsset.name}
               </h2>
               {project.foundation_locked ? (
                 <span className="badge badge-ok">
@@ -591,11 +591,11 @@ export function FoundationPicker({
                 />
 
                 <div className="row-between small muted mono">
-                  <span>Seed: {take.seed ?? '—'}</span>
+                  <span>Seed: {take.seed ?? '-'}</span>
                   <span>
                     {take.actual_duration_sec != null
                       ? `${take.actual_duration_sec.toFixed(2)}s`
-                      : '—'}
+                      : '-'}
                     {take.true_peak_db != null ? ` · TP ${take.true_peak_db.toFixed(1)}dB` : ''}
                   </span>
                 </div>

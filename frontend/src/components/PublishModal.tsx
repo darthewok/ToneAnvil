@@ -103,7 +103,7 @@ export function PublishModal({ open, project, onClose, onPublished }: PublishMod
         <div className="modal-header">
           <h3>
             <PackageCheck size={16} />
-            Publish Deliverables — {project.name}
+            Publish Deliverables - {project.name}
           </h3>
           <button type="button" className="modal-close" onClick={onClose} aria-label="Close modal">
             <X size={16} />

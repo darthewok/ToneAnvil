@@ -523,7 +523,7 @@ export function AssetInspector({
                   max="240"
                   className="mono"
                   value={bpm}
-                  placeholder="—"
+                  placeholder="-"
                   onChange={(e) => {
                     setBpm(e.target.value);
                     setDirty(true);
@@ -721,7 +721,7 @@ export function AssetInspector({
                       compact
                       lufsMeasured={t.lufs_measured}
                       actualDurationSec={t.actual_duration_sec}
-                      label={`${idx === 0 ? 'A' : 'B'} — Take #${t.take_number} (Seed ${t.seed ?? '—'})`}
+                      label={`${idx === 0 ? 'A' : 'B'} - Take #${t.take_number} (Seed ${t.seed ?? '-'})`}
                     />
                   ))}
                 </div>
@@ -799,11 +799,11 @@ export function AssetInspector({
                     />
 
                     <div className="row-between small muted mono" style={{ marginTop: 4 }}>
-                      <span>Seed: {take.seed ?? '—'}</span>
+                      <span>Seed: {take.seed ?? '-'}</span>
                       <span>
                         {take.actual_duration_sec != null
                           ? `${take.actual_duration_sec.toFixed(2)}s`
-                          : '—'}
+                          : '-'}
                         {take.lufs_measured != null ? ` · ${take.lufs_measured.toFixed(1)} LUFS` : ''}
                         {take.true_peak_db != null ? ` · TP ${take.true_peak_db.toFixed(1)}dB` : ''}
                       </span>

@@ -643,7 +643,7 @@ export function SettingsDrawer({
 
                       {detectError && (
                         <div className="small muted" style={{ color: 'var(--warn)', marginTop: 2 }}>
-                          {detectError} — you can still type a model name manually.
+                          {detectError} - you can still type a model name manually.
                         </div>
                       )}
                     </div>

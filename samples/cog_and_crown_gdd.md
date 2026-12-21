@@ -1,4 +1,4 @@
-# Cog & Crown — Game Design Document
+# Cog & Crown - Game Design Document
 
 **Game Title:** Cog & Crown  
 **Genre:** Roguelike Tabletop Autobattler  
@@ -12,9 +12,9 @@
 In **Cog & Crown**, players draft clockwork figurines from a rotating tavern shop, merge matching units to tier them up, position them on a 4x4 brass-geared board, and watch automated tactical battles unfold round by round against rival guildmasters and the Clockwork Tyrant.
 
 ### Core Loop
-1. **Tavern Draft Phase** — Spend gold coins, reroll shop dice, buy and merge units, and position synergies.
-2. **Auto-Battle Phase** — Horns sound and the mechanical board locks in; units automatically dash, clash, cast spells, and trigger relics.
-3. **Reward & Upgrade Phase** — Claim gold, level up the tavern workshop, or earn a crown victory after clearing the boss round.
+1. **Tavern Draft Phase** - Spend gold coins, reroll shop dice, buy and merge units, and position synergies.
+2. **Auto-Battle Phase** - Horns sound and the mechanical board locks in; units automatically dash, clash, cast spells, and trigger relics.
+3. **Reward & Upgrade Phase** - Claim gold, level up the tavern workshop, or earn a crown victory after clearing the boss round.
 
 ---
 
@@ -91,10 +91,10 @@ Warm acoustic-mechanical workshop soundtrack combining plucked strings, woodwind
 | `SFX_Unit_Place_Board` | Figurine placed onto board tile | 0.35 s | Solid wooden miniature clack with subtle brass gear click | Slight pitch jitter +/- 5% |
 | `SFX_Unit_Merge_Upgrade` | Two/three units fuse to upgrade | 0.85 s | Mechanical ratchet wind-up into bright crystalline chime | Duck BGM -3 dB |
 | `SFX_Shop_Reroll_Dice` | Player rerolls the tavern shop | 0.65 s | Tactile wooden dice tumble across parchment table | Mono source |
-| `SFX_Coin_Buy` | Player purchases a unit or relic | 0.4 s | Crisp clink of heavy brass coins on wood | — |
+| `SFX_Coin_Buy` | Player purchases a unit or relic | 0.4 s | Crisp clink of heavy brass coins on wood | - |
 | `SFX_Sword_Clash` | Melee clockwork knights collide | 0.45 s | Sharp steel blade clash with metallic spring ring | Spatial 2D pan by board X |
 | `SFX_Fireball_Cast` | Alchemist unit launches spell | 0.7 s | Snappy flame whoosh with warm arcane pop | Spatial 2D pan by board X |
-| `SFX_Shield_Block` | Tank unit blocks incoming hit | 0.4 s | Dense brass buckler thud with muted clang | — |
-| `SFX_Unit_KO_Pop` | Defeated miniature pops off board | 0.5 s | Crisp spring-loaded clockwork pop and tiny gear scatter | — |
+| `SFX_Shield_Block` | Tank unit blocks incoming hit | 0.4 s | Dense brass buckler thud with muted clang | - |
+| `SFX_Unit_KO_Pop` | Defeated miniature pops off board | 0.5 s | Crisp spring-loaded clockwork pop and tiny gear scatter | - |
 | `SFX_UI_Hover` | Cursor hovers over shop card | 0.2 s | Soft dry parchment brush tick | Keep subtle (-12 dB) |
 | `SFX_UI_Confirm` | Ready / Fight button pressed | 0.35 s | Warm brass latch click with crisp wooden chime | Bypass spatialization |

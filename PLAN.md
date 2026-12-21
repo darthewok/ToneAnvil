@@ -1,6 +1,6 @@
-# ToneAnvil — Architecture & Studio Overview
+# ToneAnvil - Architecture & Studio Overview
 
-> **Indie Game Audio Studio**: ToneAnvil helps solo developers and small indie teams turn a Game Design Document (GDD) into a cohesive, game-ready audio pack — complete with an Audio Style Bible, ABC-conditioned music loops, transitions, fanfares, and local UI & Foley SFX.
+> **Indie Game Audio Studio**: ToneAnvil helps solo developers and small indie teams turn a Game Design Document (GDD) into a cohesive, game-ready audio pack - complete with an Audio Style Bible, ABC-conditioned music loops, transitions, fanfares, and local UI & Foley SFX.
 
 ---
 
@@ -8,11 +8,11 @@
 
 Every project organizes assets into 5 universal video game audio categories:
 
-1. **Exploration Loop** (`exploration_loop`) — Overworld, town, or ambient loops (ACE Music V1 Flash, exported to `music/`)
-2. **Combat / Boss Loop** (`combat_loop`) — Battle, chase, and boss themes derived from the Exploration motif (ACE Music V1 Flash, exported to `music/`)
-3. **Level-Up / Victory Fanfare** (`fanfare`) — Level-up, quest completion, and boss victory flourishes (ACE Music V1 Flash, exported to `cues/`)
-4. **Transitions** (`transition`) — Area transitions, encounter intros, and musical stings (ACE Music V1 Flash, exported to `cues/`)
-5. **UI & Foley SFX** (`sfx`) — Menu interactions, footsteps, impacts, pickups, and environmental foley (TangoFlux, exported to `sfx/`)
+1. **Exploration Loop** (`exploration_loop`) - Overworld, town, or ambient loops (ACE Music V1 Flash, exported to `music/`)
+2. **Combat / Boss Loop** (`combat_loop`) - Battle, chase, and boss themes derived from the Exploration motif (ACE Music V1 Flash, exported to `music/`)
+3. **Level-Up / Victory Fanfare** (`fanfare`) - Level-up, quest completion, and boss victory flourishes (ACE Music V1 Flash, exported to `cues/`)
+4. **Transitions** (`transition`) - Area transitions, encounter intros, and musical stings (ACE Music V1 Flash, exported to `cues/`)
+5. **UI & Foley SFX** (`sfx`) - Menu interactions, footsteps, impacts, pickups, and environmental foley (TangoFlux, exported to `sfx/`)
 
 ---
 
@@ -20,12 +20,12 @@ Every project organizes assets into 5 universal video game audio categories:
 
 ### 2.1 Dual Local Audio Engines (Zero Audio BYOK)
 
-1. **ACE Music V1 Flash (`http://127.0.0.1:23765`)** — Musical loops, transitions, and fanfares (48 kHz stereo).
+1. **ACE Music V1 Flash (`http://127.0.0.1:23765`)** - Musical loops, transitions, and fanfares (48 kHz stereo).
    - **Cohesion Pipeline (ABC Score Conditioning)**:
      1. Generate **2–3 Exploration / Main Theme variations** via `POST /api/sessions` with `batch: 3, abc: true`. ACE Flash outputs both 48 kHz stereo audio and an editable **ABC musical score** (melody, chords, key, tempo, meter).
      2. Audition variations (with seamless loop seam preview) and click **Lock as Foundation**.
      3. For every derived musical asset (Combat/Boss Loops, Transitions, Level-Up / Victory Fanfares), the LLM or built-in adapter transforms the Foundation's `abc_score` + Audio Style Bible into an adapted ABC score (e.g., transposing D major → D minor, shifting 96 → 132 BPM, preserving the signature motif) + refined prompt caption.
-2. **TangoFlux (`declare-lab/TangoFlux`)** — Self-contained local Python/PyTorch worker for non-musical foley & UI SFX (44.1 kHz stereo up to 30s).
+2. **TangoFlux (`declare-lab/TangoFlux`)** - Self-contained local Python/PyTorch worker for non-musical foley & UI SFX (44.1 kHz stereo up to 30s).
    - Every asset row lets you toggle between `ACE Flash` and `TangoFlux` at any time.
 
 ### 2.2 Sequential GPU Job Queue
@@ -35,7 +35,7 @@ Every project organizes assets into 5 universal video game audio categories:
 
 ---
 
-## 3. Unified AI (LLM) Layer — Local & BYOK
+## 3. Unified AI (LLM) Layer - Local & BYOK
 
 Accessible via the **Settings** drawer with **Test Connection** and local VRAM unload controls:
 - **Local**: Ollama (`http://localhost:11434/v1`), LM Studio (`http://localhost:1234/v1`), or any OpenAI-compatible endpoint.

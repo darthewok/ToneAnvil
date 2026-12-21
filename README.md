@@ -1,6 +1,6 @@
 # ToneAnvil
 
-**Local-First Indie Game Audio Studio — turn a Game Design Document (GDD) into a cohesive, engine-ready game audio pack.**
+**Local-First Indie Game Audio Studio - turn a Game Design Document (GDD) into a cohesive, engine-ready game audio pack.**
 
 ![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/Backend-FastAPI-009688?logo=fastapi&logoColor=white)
@@ -9,7 +9,7 @@
 ![Local Audio](https://img.shields.io/badge/Audio-100%25%20Local-navy)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
-ToneAnvil helps solo developers and small indie teams go from a plain-text Game Design Document (`.md`, `.txt`, `.pdf`, `.docx`) to a mastered, consistent pack of music loops, combat themes, transitions, fanfares, and UI/foley SFX—with **zero cloud audio API fees**.
+ToneAnvil helps solo developers and small indie teams go from a plain-text Game Design Document (`.md`, `.txt`, `.pdf`, `.docx`) to a mastered, consistent pack of music loops, combat themes, transitions, fanfares, and UI/foley SFX - with **zero cloud audio API fees**.
 
 ![ToneAnvil Architecture Flow](docs/toneanvil_architecture_flow.png)
 
@@ -41,7 +41,7 @@ ToneAnvil treats game audio as a **single coherent system** anchored to your gam
    - `UI & Foley SFX` (`sfx/`)
 
 2. **ABC Score Conditioning ("Lock as Foundation")**  
-   Generate 2–3 Main Theme / Exploration variations locally with **ACE Music V1 Flash**. It outputs both 48 kHz stereo audio and an editable **ABC musical score** (melody, chords, key, tempo, meter). Audition takes with a **Loop Seam Preview** button (jumps to `duration_sec - 3.0s`), pick your favorite, and click **Lock as Foundation**. Every derived cue—combat themes, boss transitions, victory fanfares—adapts that locked ABC score and Style Bible (for example, transposing D major at 96 BPM → D minor at 132 BPM) so the entire soundtrack shares real musical DNA.
+   Generate 2–3 Main Theme / Exploration variations locally with **ACE Music V1 Flash**. It outputs both 48 kHz stereo audio and an editable **ABC musical score** (melody, chords, key, tempo, meter). Audition takes with a **Loop Seam Preview** button (jumps to `duration_sec - 3.0s`), pick your favorite, and click **Lock as Foundation**. Every derived cue - combat themes, boss transitions, victory fanfares - adapts that locked ABC score and Style Bible (for example, transposing D major at 96 BPM → D minor at 132 BPM) so the entire soundtrack shares real musical DNA.
 
 3. **Dual Local Audio Engines on One Sequential GPU Queue**  
    **ACE Music V1 Flash** handles musical loops, transitions, and fanfares, while **TangoFlux** handles UI & foley SFX. A **single sequential GPU job queue** coordinates both engines with automatic VRAM unloading so they never compete for GPU memory.
@@ -120,15 +120,15 @@ ToneAnvil_v1.1/
 ### TangoFlux (`declare-lab/TangoFlux`) (UI & Foley SFX)
 - **Output**: 44.1 kHz stereo audio, up to 30 seconds per clip.
 - **Role**: Menu clicks, footsteps, weapon impacts, pickups, ambient textures, and environmental foley.
-- **How it runs**: Isolated persistent Python subprocess worker (via `TONEANVIL_TANGOFLUX_PYTHON`, `backend/.venv-tangoflux`, or `ACE_REPO/.venv`)—or in-process if `tangoflux` and `torch` are installed in `backend/.venv`.
+- **How it runs**: Isolated persistent Python subprocess worker (via `TONEANVIL_TANGOFLUX_PYTHON`, `backend/.venv-tangoflux`, or `ACE_REPO/.venv`) - or in-process if `tangoflux` and `torch` are installed in `backend/.venv`.
 - **VRAM discipline**: Lazy-loads only when an SFX job runs and automatically unloads before ACE Flash runs or after idle timeout (configurable `auto` | `cuda` | `cpu` device selection in **Settings**).
 - You can toggle any individual asset row between `ACE Flash` and `TangoFlux` at any time.
 
-### Unified LLM Layer (Optional — Built-in Offline Fallback Included)
+### Unified LLM Layer (Optional - Built-in Offline Fallback Included)
 Configure in the **Settings** drawer (with **Test Connection** and local VRAM unload controls):
 - **Local**: Ollama (`http://localhost:11434/v1`), LM Studio (`http://localhost:1234/v1`), or any OpenAI-compatible server.
 - **BYOK Cloud**: Google Gemini, OpenAI, or Anthropic.
-- **Offline Fallback**: Deterministic built-in GDD parser and ABC score adapter—ToneAnvil works out of the box even with no LLM configured.
+- **Offline Fallback**: Deterministic built-in GDD parser and ABC score adapter - ToneAnvil works out of the box even with no LLM configured.
 
 ---
 
@@ -219,7 +219,7 @@ Then open `http://127.0.0.1:4210`.
 1. **Create a Project & Import a GDD**  
    Open **New Project** and upload or paste a Game Design Document (try the included `samples/emberveil_chronicles_gdd.md` or `samples/cog_and_crown_gdd.md`). ToneAnvil parses it into an editable **Audio Style Bible** and a 5-category **Asset Manifest**.
 2. **Configure Your LLM (Optional)**  
-   Open the **Settings** drawer to connect Ollama, LM Studio, Gemini, OpenAI, or Anthropic—or leave it blank to use the deterministic offline parser and ABC adapter. Run **Test Connection** to verify.
+   Open the **Settings** drawer to connect Ollama, LM Studio, Gemini, OpenAI, or Anthropic - or leave it blank to use the deterministic offline parser and ABC adapter. Run **Test Connection** to verify.
 3. **Generate & Lock Your Musical Foundation**  
    Generate 2–3 **Exploration Loop** / Main Theme variations via ACE Music V1 Flash. Audition each take in the WaveSurfer player, check the seamless transition using **Loop Seam Preview**, edit the **ABC score** if desired, and click **Lock as Foundation**.
 4. **Adapt & Generate Derived Music + SFX**  

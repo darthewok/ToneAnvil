@@ -161,7 +161,7 @@ export function ProjectStudioPage({
               <strong>Sequential GPU Queue:</strong>
               <span>
                 {activeJobs[0].asset_name || activeJobs[0].job_type}{' '}
-                <span className="mono muted">({activeJobs[0].engine})</span> —{' '}
+                <span className="mono muted">({activeJobs[0].engine})</span> -{' '}
                 {activeJobs[0].message}
               </span>
               <div className="queue-strip-bar" aria-hidden="true">
@@ -350,13 +350,13 @@ export function ProjectStudioPage({
                             : `${asset.duration_sec}s (spec)`}
                         </td>
                         <td className="num mono">
-                          {take?.lufs_measured != null ? `${take.lufs_measured.toFixed(1)}` : '—'}
+                          {take?.lufs_measured != null ? `${take.lufs_measured.toFixed(1)}` : '-'}
                         </td>
                         <td className="center">
                           {asset.abc_score || take?.abc_score ? (
                             <span className="badge badge-der">scores/{asset.slug}.abc</span>
                           ) : (
-                            <span className="muted">—</span>
+                            <span className="muted">-</span>
                           )}
                         </td>
                         <td className="center">
