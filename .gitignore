@@ -1,0 +1,31 @@
+# Python virtual environments & caches
+backend/.venv/
+backend/.venv-tangoflux/
+**/__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+
+# Frontend dependencies & build output
+frontend/node_modules/
+frontend/dist/
+
+# Local environment & secrets
+local.env
+.env
+.env.local
+
+# Generated runtime data (preserve empty directory markers)
+data/*
+!data/.gitkeep
+exports/*
+!exports/.gitkeep
+tmp/*
+!tmp/.gitkeep
+
+# OS & IDE noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
